@@ -12,6 +12,6 @@ Repository = "https://github.com/vjumpkung/comfyui-sopro-tts"
 PublisherId = "vjumpkung"
 DisplayName = "ComfyUI-SoPro-TTS"
 Icon = ""
-includes = [] 
+# includes = [] 
 # "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
 
