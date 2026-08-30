@@ -15,7 +15,7 @@ The default model supports English (`en`), European Portuguese (`pt`), French (`
 From this custom-node directory, install the Python dependency into the same environment that runs ComfyUI:
 
 ```powershell
-D:\ComfyUI\.venv\Scripts\python.exe -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 Adjust the Python path if your ComfyUI installation uses a portable or different virtual environment, then restart ComfyUI.

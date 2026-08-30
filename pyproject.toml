@@ -1,16 +1,16 @@
 [project]
-name = ""
-description = ""
+name = "sopro-tts"
+description = "ComfyUI V3 custom nodes for [SoPro](https://github.com/samuel-vitorino/sopro), a lightweight multilingual text-to-speech model with zero-shot voice cloning."
 version = "1.0.0"
 license = "LICENSE"
 
 [project.urls]
-Repository = ""
+Repository = "https://github.com/vjumpkung/comfyui-sopro-tts"
 #  Used by Comfy Registry https://registry.comfy.org
 
 [tool.comfy]
-PublisherId = ""
-DisplayName = "ComfyUI-AIT"
+PublisherId = "vjumpkung"
+DisplayName = "ComfyUI-SoPro-TTS"
 Icon = ""
 includes = [] 
 # "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
