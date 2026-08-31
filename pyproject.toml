@@ -1,7 +1,7 @@
 [project]
 name = "sopro-tts"
 description = "ComfyUI V3 custom nodes for [SoPro](https://github.com/samuel-vitorino/sopro), a lightweight multilingual text-to-speech model with zero-shot voice cloning."
-version = "1.0.0"
+version = "1.0.1"
 license = "LICENSE"
 
 [project.urls]

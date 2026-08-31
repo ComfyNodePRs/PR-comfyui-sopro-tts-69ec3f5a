@@ -7,14 +7,8 @@
     {
       "id": 36,
       "type": "LoadAudio",
-      "pos": [
-        440.4949507247079,
-        156.73295804450078
-      ],
-      "size": [
-        323.798828125,
-        186
-      ],
+      "pos": [440.4949507247079, 156.73295804450078],
+      "size": [323.798828125, 186],
       "flags": {},
       "order": 0,
       "mode": 0,
@@ -23,9 +17,7 @@
         {
           "name": "AUDIO",
           "type": "AUDIO",
-          "links": [
-            12
-          ]
+          "links": [12]
         }
       ],
       "properties": {
@@ -50,14 +42,8 @@
     {
       "id": 34,
       "type": "Sopro_Synthesize",
-      "pos": [
-        1187.8199846219181,
-        -31.151339476160185
-      ],
-      "size": [
-        400,
-        372
-      ],
+      "pos": [1187.8199846219181, -31.151339476160185],
+      "size": [400, 372],
       "flags": {},
       "order": 3,
       "mode": 0,
@@ -77,9 +63,7 @@
         {
           "name": "audio",
           "type": "AUDIO",
-          "links": [
-            13
-          ]
+          "links": [13]
         }
       ],
       "properties": {
@@ -121,14 +105,8 @@
     {
       "id": 35,
       "type": "Sopro_PrepareReference",
-      "pos": [
-        814.5637862748131,
-        110.88998283788916
-      ],
-      "size": [
-        307.8013671875,
-        126
-      ],
+      "pos": [814.5637862748131, 110.88998283788916],
+      "size": [307.8013671875, 126],
       "flags": {},
       "order": 2,
       "mode": 0,
@@ -148,9 +126,7 @@
         {
           "name": "reference",
           "type": "SOPRO_REFERENCE",
-          "links": [
-            10
-          ]
+          "links": [10]
         }
       ],
       "properties": {
@@ -160,11 +136,7 @@
         },
         "Node name for S&R": "Sopro_PrepareReference"
       },
-      "widgets_values": [
-        20,
-        29480476115005,
-        "randomize"
-      ],
+      "widgets_values": [20, 29480476115005, "randomize"],
       "widgets_values_named": {
         "reference_seconds": 20,
         "seed": 29480476115005,
@@ -174,14 +146,8 @@
     {
       "id": 37,
       "type": "PreviewAudio",
-      "pos": [
-        1622.894364787208,
-        -20.267041955499224
-      ],
-      "size": [
-        387,
-        158
-      ],
+      "pos": [1622.894364787208, -20.267041955499224],
+      "size": [387, 158],
       "flags": {},
       "order": 4,
       "mode": 0,
@@ -214,14 +180,8 @@
     {
       "id": 32,
       "type": "Sopro_LoadModel",
-      "pos": [
-        445.85823337541854,
-        -25.73606729529811
-      ],
-      "size": [
-        329,
-        137
-      ],
+      "pos": [445.85823337541854, -25.73606729529811],
+      "size": [329, 137],
       "flags": {},
       "order": 1,
       "mode": 0,
@@ -230,10 +190,7 @@
         {
           "name": "model",
           "type": "SOPRO_MODEL",
-          "links": [
-            9,
-            11
-          ]
+          "links": [9, 11]
         }
       ],
       "properties": {
@@ -243,12 +200,7 @@
         },
         "Node name for S&R": "Sopro_LoadModel"
       },
-      "widgets_values": [
-        "samuel-vitorino/sopro-v2-turbo",
-        "auto",
-        "none",
-        ""
-      ],
+      "widgets_values": ["samuel-vitorino/sopro-v2-turbo", "auto", "none", ""],
       "widgets_values_named": {
         "model": "samuel-vitorino/sopro-v2-turbo",
         "device": "auto",
@@ -258,56 +210,18 @@
     }
   ],
   "links": [
-    [
-      9,
-      32,
-      0,
-      34,
-      0,
-      "SOPRO_MODEL"
-    ],
-    [
-      10,
-      35,
-      0,
-      34,
-      1,
-      "SOPRO_REFERENCE"
-    ],
-    [
-      11,
-      32,
-      0,
-      35,
-      0,
-      "SOPRO_MODEL"
-    ],
-    [
-      12,
-      36,
-      0,
-      35,
-      1,
-      "AUDIO"
-    ],
-    [
-      13,
-      34,
-      0,
-      37,
-      0,
-      "AUDIO"
-    ]
+    [9, 32, 0, 34, 0, "SOPRO_MODEL"],
+    [10, 35, 0, 34, 1, "SOPRO_REFERENCE"],
+    [11, 32, 0, 35, 0, "SOPRO_MODEL"],
+    [12, 36, 0, 35, 1, "AUDIO"],
+    [13, 34, 0, 37, 0, "AUDIO"]
   ],
   "groups": [],
   "config": {},
   "extra": {
     "ds": {
       "scale": 1,
-      "offset": [
-        -275.8943647872079,
-        298.2670419554992
-      ]
+      "offset": [-275.8943647872079, 298.2670419554992]
     },
     "ue_links": [],
     "links_added_by_ue": [],
